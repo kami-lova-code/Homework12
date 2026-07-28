@@ -13,7 +13,7 @@ public class Main {
         if (year < 1584) {
             System.out.println(" Год должен быть больше, чем 1584 ");
         } else if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
-            System.out.println(year + " год является высокосным");
+            System.out.println(year + " год является высокосным.");
         } else {
             System.out.println(year + " год не является высокосным");
         }
