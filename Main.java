@@ -15,15 +15,15 @@ public class Main {
         } else if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
             System.out.println(year + " год является высокосным.");
         } else {
-            System.out.println(year + " год не является высокосным");
+            System.out.println(year + " год не является высокосным.");
         }
 
         int clientOS = 0;
         int clientDeviceYear = 2025;
-        changeOS(clientOS, clientDeviceYear);
+        selectAppVersion(clientOS, clientDeviceYear);
     }
 
-    public static void changeOS(int clientOS, int clientDeviceYear) {
+    public static void selectAppVersion(int clientOS, int clientDeviceYear) {
         int currentYear = LocalDate.now().getYear();
         if (clientOS == 0 && clientDeviceYear < currentYear) {
             System.out.println("Установите облегчённую версию приложения для iOS по ссылке");
@@ -36,22 +36,21 @@ public class Main {
         }
 
 
-        int distance = 95;
-        calculateDeliveryDays(distance);
+        int deliveryDistance = 95;
+        calculateDeliveryDays(deliveryDistance);
     }
 
-    public static void calculateDeliveryDays(int distance) {
-        int deliverydays = 1;
-        if (distance > 100) {
+    public static void calculateDeliveryDays(int deliveryDistance) {
+        int deliveryDays = 1;
+        if (deliveryDistance > 100) {
             System.out.println("Доставки нет.");
-        } else if (distance > 20) {
-            deliverydays++;
-            if (distance > 60) {
-                deliverydays++;
-                System.out.println("Потребуется дней:" + deliverydays);
+        } else if (deliveryDistance > 20) {
+            deliveryDays++;
+            if (deliveryDistance > 60) {
+                deliveryDays++;
+                System.out.println("Потребуется дней:" + deliveryDays);
             }
         }
-
     }
 }
 
